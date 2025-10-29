@@ -1,0 +1,31 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Libros {
+  id_libro Int     @id @default(autoincrement())
+  titulo   String?
+  autor    String?
+  ano_publicacion Int?
+  en_stock Boolean?
+
+
+}
+
+model usuarios {
+  id_usuario     Int     @id @default(autoincrement())
+  nombre         String?
+  contrasena     String?
+  rol            String? @default("user")
+}
+
+
+
+
+
