@@ -1,4 +1,4 @@
-class Libros{
+export class Libros{
 	constructor(
 	public titulo: string,
 	public autor: string,
